@@ -1,0 +1,33 @@
+# Mohamed Aziz Ben Khalifa: portfolio
+
+My personal portfolio: AI, full-stack and embedded projects.
+
+**Live site:** https://aziz-ben-khalifa.pages.dev
+
+It has two pages: the portfolio, and a page for [VoicePilot AI](https://aziz-ben-khalifa.pages.dev/voicepilot) with its download.
+
+## Built with
+
+React 19, TypeScript, Vite, Tailwind CSS and Motion. Hosted on Cloudflare Pages.
+
+## Run it
+
+```bash
+npm install
+npm run dev
+```
+
+The site opens at http://localhost:5173.
+
+| Command | What it does |
+|---|---|
+| `npm run build` | Checks types and builds the site into `dist` |
+| `npm run preview` | Serves the built site at http://localhost:4173 |
+| `npm run deploy` | Builds and publishes to Cloudflare Pages (needs access to the account) |
+
+## Edit it
+
+- Text, projects, skills and links: `src/data/site.ts`
+- VoicePilot page: `src/VoicePilotPage.tsx`
+- Technology logos: `scripts/build-logos.mjs`, which generates `src/components/logos.json`
+- Screenshots: `public/projects`

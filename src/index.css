@@ -1,0 +1,51 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-*: initial;
+  --color-ink: #0f1012;
+  --color-ink-2: #17181c;
+  --color-bone: #ede8dd;
+  --color-ash: #a9a498;
+  --color-volt: #2e4bff;
+  --color-volt-soft: #93a2ff;
+  --color-gold: #dba53f;
+  --font-display: 'Unbounded Variable', system-ui, sans-serif;
+  --font-body: 'Space Grotesk Variable', system-ui, sans-serif;
+}
+
+@layer base {
+  html { background: var(--color-ink); color: var(--color-bone); scroll-behavior: smooth; scrollbar-gutter: stable; -webkit-text-size-adjust: 100%; }
+  body { font-family: var(--font-body); line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  strong { font-weight: 700; color: var(--color-gold); }
+  p, h1, h2, h3 { text-wrap: pretty; }
+  a, button { cursor: pointer; }
+  :focus-visible { outline: 2px solid var(--color-volt-soft); outline-offset: 4px; }
+  ::selection { background: var(--color-volt); color: var(--color-bone); }
+}
+
+@layer components {
+  .heading { font-family: var(--font-display); font-weight: 600; line-height: 1.22; letter-spacing: -0.025em; text-wrap: balance; }
+  .sub { font-weight: 700; margin-bottom: 0.5rem; }
+  .btn { display: inline-flex; align-items: center; gap: 0.6em; min-height: 2.9rem; padding: 0 1.4rem; border-radius: 0.4rem; font-weight: 650; transition: background-color 0.2s; }
+  .btn-main { background: var(--color-volt); }
+  .btn-main:hover { background: #2540e0; }
+  .btn-quiet { background: #25262c; }
+  .btn-quiet:hover { background: #303138; }
+  /* Hover: the icon hops and tilts once. Nothing moves on its own. */
+  .tech svg { transition: filter 0.3s; }
+  .tech:hover svg, .tech:focus-visible svg { animation: hop 0.6s ease-out; filter: brightness(1.12); }
+  .ai-mark:hover svg { animation: hop 0.6s ease-out; }
+  .agent-signal path { stroke-dasharray: 12 100; stroke-dashoffset: 13; }
+  .agent-map:hover .agent-signal path { animation: signal 1.3s ease-in-out; }
+  .project-dialog::backdrop { background: rgb(8 8 10 / 0.8); }
+  .project-dialog { animation: appear 0.25s ease-out; }
+}
+
+@keyframes hop { 30% { transform: translateY(-9px) rotate(-9deg) scale(1.12); } 60% { transform: translateY(0) rotate(6deg) scale(1.05); } }
+@keyframes signal { to { stroke-dashoffset: -101; } }
+@keyframes appear { from { opacity: 0; } }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
