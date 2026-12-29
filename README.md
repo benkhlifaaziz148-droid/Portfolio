@@ -4,7 +4,7 @@ My personal portfolio: AI, full-stack and embedded projects.
 
 **Live site:** https://aziz-ben-khalifa.pages.dev
 
-It has two pages: the portfolio, and a page for [VoicePilot AI](https://aziz-ben-khalifa.pages.dev/voicepilot) with its download.
+It has three pages: the portfolio, a page for [VoicePilot AI](https://aziz-ben-khalifa.pages.dev/voicepilot) with its download, and a tour of [EduBus](https://aziz-ben-khalifa.pages.dev/edubus/).
 
 ## Built with
 
@@ -29,5 +29,6 @@ The site opens at http://localhost:5173.
 
 - Text, projects, skills and links: `src/data/site.ts`
 - VoicePilot page: `src/VoicePilotPage.tsx`
+- EduBus page: `public/edubus/index.html`
 - Technology logos: `scripts/build-logos.mjs`, which generates `src/components/logos.json`
 - Screenshots: `public/projects`

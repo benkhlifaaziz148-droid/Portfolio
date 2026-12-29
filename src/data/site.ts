@@ -120,11 +120,18 @@ export const projects: Project[] = [
     repo: 'https://github.com/benkhlifaaziz148-droid/study-connect', demo: 'https://studyconnect.denmarkeast.cloudapp.azure.com',
   },
   {
-    slug: 'smart-bus', title: 'Smart Bus', subtitle: 'A connected school transport platform',
+    slug: 'smart-bus', title: 'EduBus', subtitle: 'A smart school bus platform',
     context: 'End-of-studies project at Lifeye, 2025 – 2026', categories: ['AI', 'Web', 'Mobile', 'IoT'],
     summary: 'Live GPS, RFID attendance, driver drowsiness detection and AI lessons triggered by location, in one system.',
     tech: ['Raspberry Pi 4', 'SIM808', 'RC522', 'MQTT / HiveMQ', 'PHP', 'MySQL', 'OpenCV', 'Gemini API', 'Flutter'],
-      overview: 'A complete IoT ecosystem for the school run. Hardware on the bus, a cloud backend, a mobile app for families and a web dashboard for the school all share the same live picture.',
+    images: [
+      { src: '/edubus/img/a-dashboard.webp', alt: 'The EduBus dashboard with sample data: buses on the map and recent alerts' },
+      { src: '/edubus/img/a-trip.webp', alt: 'A planned route from Ariana to Carthage on the live map' },
+      { src: '/edubus/img/a-presence.webp', alt: 'The attendance page, filled in by card taps, with made-up students' },
+      { src: '/edubus/img/a-eco.webp', alt: 'Speeds and driving scores for each driver, with sample data' },
+      { src: '/edubus/img/a-geofencing.webp', alt: 'The map of monuments that trigger a lesson and a quiz' },
+    ],
+    overview: 'A complete IoT ecosystem for the school run. Hardware on the bus, a cloud backend, a mobile app for families and a web dashboard for the school all share the same live picture.',
     problem: 'Once a school bus leaves, parents and staff lose sight of it. They can’t see where it is, who is on board, or whether the driver is alert.',
     solution: 'Put the sensing on the bus and publish every event as it happens. Parents get a notification when a child boards or leaves, the school sees the route live, and the driver is warned before tiredness turns into an incident.',
     architecture: [
@@ -146,7 +153,7 @@ export const projects: Project[] = [
       'Location had to become a trigger for content, not only a dot on a map.',
     ],
     result: 'An integrated platform covering embedded hardware, cloud, mobile and web, built as my end-of-studies project.',
-    repo: null, demo: null,
+    repo: null, demo: null, page: '/edubus/',
   },
   {
     slug: 'rfid-access', title: 'Access & Productivity', subtitle: 'RFID tracking with a live web console',
@@ -256,7 +263,7 @@ export type Entry = {
 /** Shown in this order. */
 export const timeline: Entry[] = [
   {
-    id: 'lifeye', kind: 'Final project', title: 'Smart Bus platform', place: 'Lifeye, Tunis',
+    id: 'lifeye', kind: 'Final project', title: 'EduBus, smart bus platform', place: 'Lifeye, Tunis',
     dates: '2025 – 2026',
     points: ['Designed a complete IoT ecosystem: live GPS, RFID attendance, drowsiness detection and AI geofencing.', 'Connected on-board hardware to a cloud backend, a Flutter app and a web dashboard.'],
   },
