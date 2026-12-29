@@ -54,7 +54,7 @@ function Intro() {
           <a className="btn btn-main" href="#projects">See my work</a>
           <a className="btn btn-quiet" href="#contact">Contact me</a>
         </div>
-        {profile.available && <p className="mt-8 flex items-center justify-center gap-2.5 text-ash lg:justify-start"><span className="h-2 w-2 rounded-full bg-volt-soft" aria-hidden="true" />Available for work in {profile.city}</p>}
+        {profile.available && <p className="mt-8 flex items-center justify-center gap-2.5 text-ash lg:justify-start"><span className="h-2 w-2 rounded-full bg-volt-soft" aria-hidden="true" />Open to work</p>}
       </FadeIn>
       <FadeIn className="mx-auto w-full max-w-[21rem] lg:max-w-none"><AgentMap /></FadeIn>
     </section>
