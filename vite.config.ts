@@ -6,6 +6,6 @@ import { defineConfig } from 'vite'
 export default defineConfig({
   plugins: [react(), tailwindcss()],
   resolve: { alias: { '@': fileURLToPath(new URL('./src', import.meta.url)) } },
-  // Two pages: the portfolio and VoicePilot's own page.
-  build: { rollupOptions: { input: ['index.html', 'voicepilot.html'] } },
+  // Three pages: the portfolio, VoicePilot and EduBus.
+  build: { rollupOptions: { input: ['index.html', 'voicepilot.html', 'edubus/index.html'] } },
 })
