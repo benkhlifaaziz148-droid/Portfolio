@@ -157,7 +157,7 @@ export const projects: Project[] = [
   },
   {
     slug: 'rfid-access', title: 'Access & Productivity', subtitle: 'RFID tracking with a live web console',
-    context: 'Internship at Dataraise, 2024', categories: ['IoT', 'Web'],
+    context: 'Internship at Dataraise, 2025', categories: ['IoT', 'Web'],
     summary: 'Badge readers on ESP boards feeding a role-based dashboard with logs, statistics and access levels.',
     tech: ['ESP32', 'ESP8266', 'RC522', 'PHP', 'MySQL'],
       overview: 'An access and productivity tracking system. Staff badge in on an RFID reader and the operations team sees logs, statistics and access levels in real time.',
@@ -179,7 +179,7 @@ export const projects: Project[] = [
   },
   {
     slug: 'inventory', title: 'Event Inventory', subtitle: 'Equipment management for an events company',
-    context: 'Internship at Millesima Events, 2023', categories: ['Web'],
+    context: 'Internship at Millesima Events, 2024', categories: ['Web'],
     summary: 'A web application to follow stock and equipment, with full authentication and user roles.',
     tech: ['Web application', 'Authentication', 'Role management'],
       overview: 'A web application for managing the inventory and equipment of an events company, with complete authentication and role management.',
@@ -269,12 +269,12 @@ export const timeline: Entry[] = [
   },
   {
     id: 'dataraise', kind: 'Internship', title: 'Embedded systems developer', place: 'Dataraise, Tunis',
-    dates: 'Jan – Feb 2024',
+    dates: 'Jan – Feb 2025',
     points: ['Built an RFID access and productivity tracker on ESP32 and ESP8266 with a live web interface.', 'Developed a PHP and MySQL dashboard with user roles that removed manual tracking for the operations team.'],
   },
   {
     id: 'millesima', kind: 'Internship', title: 'IT & web developer', place: 'Millesima Events, Tunis',
-    dates: 'Jan – Feb 2023',
+    dates: 'Jan – Feb 2024',
     points: ['Built an inventory and equipment web application with full authentication and role management.', 'Helped the technical team supervise and optimize the company’s IT systems.'],
   },
   {
