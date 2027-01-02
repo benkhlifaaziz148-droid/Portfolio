@@ -1,4 +1,4 @@
-import { AudioLines, HeartPulse, KeyRound, MapPin, Nfc, Radio, ShieldCheck, Smartphone, Globe, Brain, Cpu, Thermometer, type LucideIcon } from 'lucide-react'
+import { AudioLines, CalendarClock, Database, HeartPulse, SlidersHorizontal, KeyRound, MapPin, Nfc, Radio, ShieldCheck, Smartphone, Globe, Brain, Cpu, Thermometer, type LucideIcon } from 'lucide-react'
 import type { ReactNode } from 'react'
 import logos from './logos.json'
 
@@ -27,6 +27,7 @@ const drawn: Record<string, ReactNode> = {
 /** Hardware parts and concepts: a clear symbol in a palette colour. */
 const symbols: Record<string, [LucideIcon, string]> = {
   SIM808: [MapPin, '#ef6a5b'], RC522: [Nfc, '#4a9bdc'], RFID: [Nfc, '#4a9bdc'], Mercure: [Radio, '#a78bfa'], Whisper: [AudioLines, '#5fd0a8'],
+  Room: [Database, '#5fc3e8'], WorkManager: [CalendarClock, '#dba53f'], DataStore: [SlidersHorizontal, '#a78bfa'],
   Authentication: [KeyRound, '#dba53f'], 'Role management': [ShieldCheck, '#5fd0a8'], 'Web application': [Globe, '#93a2ff'],
   'Environmental sensors': [Thermometer, '#ef6a5b'], 'Pulse sensor': [HeartPulse, '#ef6a5b'],
   AI: [Brain, '#93a2ff'], Web: [Globe, '#5fc3e8'], Mobile: [Smartphone, '#5fd0a8'], IoT: [Cpu, '#dba53f'],

@@ -9,7 +9,7 @@ const sets = Object.fromEntries(['logos', 'devicon'].map((s) => [s, require(`@ic
 const full = {
   Python: 'logos:python', FastAPI: 'logos:fastapi-icon', n8n: 'logos:n8n-icon', OpenCV: 'devicon:opencv', Gemini: 'logos:google-gemini-icon',
   JavaScript: 'logos:javascript', 'Node.js': 'logos:nodejs-icon', PHP: 'logos:php', MySQL: 'logos:mysql-icon', MongoDB: 'logos:mongodb-icon', Firebase: 'logos:firebase-icon',
-  Flutter: 'logos:flutter-icon', Dart: 'logos:dart', 'C/C++': 'logos:c-plusplus', 'Raspberry Pi': 'logos:raspberry-pi', Arduino: 'devicon:arduino', React: 'logos:react', Docker: 'logos:docker-icon', Chroma: 'logos:chroma', Qt: 'logos:qt',
+  Flutter: 'logos:flutter-icon', Dart: 'logos:dart', Kotlin: 'logos:kotlin-icon', 'Jetpack Compose': 'devicon:jetpackcompose', 'C/C++': 'logos:c-plusplus', 'Raspberry Pi': 'logos:raspberry-pi', Arduino: 'devicon:arduino', React: 'logos:react', Docker: 'logos:docker-icon', Chroma: 'logos:chroma', Qt: 'logos:qt',
   LinkedIn: 'logos:linkedin-icon',
 }
 // Single-colour brands. The second value replaces a brand colour too dark to see on charcoal.

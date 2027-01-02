@@ -60,7 +60,7 @@ export function ProjectDialog({ project: p, onClose }: { project: Project; onClo
         {p.images && (
           <section>
             <h3 className="sub">Screenshots</h3>
-            <div className="grid gap-4 sm:grid-cols-2">{p.images.slice(1).map((i) => <a key={i.src} href={i.src} target="_blank" rel="noreferrer"><img src={i.src} alt={`${i.alt} (opens full size in a new tab)`} loading="lazy" className="w-full rounded" /></a>)}</div>
+            <div className={`grid gap-4 ${p.portrait ? 'grid-cols-2 sm:grid-cols-4' : 'sm:grid-cols-2'}`}>{p.images.slice(1).map((i) => <a key={i.src} href={i.src} target="_blank" rel="noreferrer"><img src={i.src} alt={`${i.alt} (opens full size in a new tab)`} loading="lazy" className="w-full rounded" /></a>)}</div>
           </section>
         )}
         <section>

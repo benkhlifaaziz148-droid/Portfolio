@@ -34,8 +34,8 @@ export const nav = [
 /** Tools by discipline. Logos are matched by name in components/TechIcon. */
 export const stack = [
   { title: 'AI engineering', tools: ['Python', 'FastAPI', 'LLM', 'LangChain', 'LangGraph', 'RAG', 'Agentic AI', 'n8n', 'Gemini', 'OpenCV'] },
-  { title: 'Full-stack', tools: ['JavaScript', 'Node.js', 'PHP', 'MySQL', 'MongoDB', 'Firebase'] },
-  { title: 'Mobile', tools: ['Flutter', 'Dart'] },
+  { title: 'Full-stack', tools: ['React', 'JavaScript', 'Node.js', 'PHP', 'MySQL', 'MongoDB', 'Firebase'] },
+  { title: 'Mobile', tools: ['Flutter', 'Dart', 'Kotlin', 'Jetpack Compose'] },
   { title: 'Embedded & IoT', tools: ['C/C++', 'ESP32', 'Raspberry Pi', 'STM32', 'Arduino', 'MQTT', 'Bluetooth', 'NFC', 'Node-RED'] },
 ]
 
@@ -58,6 +58,8 @@ export type Project = {
   result: string
   /** Real screenshots, first one on the card. Without them a drawing is shown. */
   images?: { src: string; alt: string }[]
+  /** The screenshots after the first are phone screens, shown four in a row. */
+  portrait?: boolean
   /** Direct link to the installer. */
   download?: string
   /** The project's own page on this site. */
@@ -154,6 +156,35 @@ export const projects: Project[] = [
     ],
     result: 'An integrated platform covering embedded hardware, cloud, mobile and web, built as my end-of-studies project.',
     repo: 'https://github.com/benkhlifaaziz148-droid/edubus', demo: null, page: '/edubus/',
+  },
+  {
+    slug: 'masroufi', title: 'Masroufi', subtitle: 'A private expense tracker for Android',
+    context: 'Android course project, 2027', categories: ['Mobile'],
+    summary: 'Expenses, income, budgets and recurring payments in an offline app that keeps your data on your phone.',
+    tech: ['Kotlin', 'Jetpack Compose', 'Room', 'SQLite', 'WorkManager', 'DataStore'],
+    portrait: true,
+    images: [
+      { src: '/masroufi/cover.webp', alt: 'Three Masroufi screens: the overview, the statistics and the budgets' },
+      { src: '/masroufi/home.webp', alt: 'The overview, with the balance, monthly totals and budget warnings' },
+      { src: '/masroufi/stats.webp', alt: 'A ring chart of the month’s expenses by category' },
+      { src: '/masroufi/budgets.webp', alt: 'Budgets by category, some close to their limit' },
+      { src: '/masroufi/history.webp', alt: 'The transaction history, grouped by day' },
+    ],
+    overview: 'An Android app for following daily spending. It records expenses and income, handles the payments that come back every month and shows what is left in each budget. Everything is stored on the phone, with no account or server.',
+    problem: 'Small expenses are easy to forget, and many budget apps ask you to send your finances to someone else’s server.',
+    solution: 'A fully local app that never asks for internet access. Entries take a few taps, recurring payments record themselves and a notification tells you when a budget is exceeded.',
+    architecture: [
+      { label: 'Screens', detail: 'Jetpack Compose interface that only displays state, with charts drawn on Canvas' },
+      { label: 'ViewModels', detail: 'Keep each screen’s state and validate the forms' },
+      { label: 'Repository', detail: 'The single way in to a user’s data, used by every screen' },
+      { label: 'Storage', detail: 'Room and SQLite, with one database per user. Settings are in DataStore' },
+      { label: 'Background', detail: 'WorkManager records recurring payments, even when the app is closed' },
+    ],
+    features: ['Monthly budgets with a notification when one is exceeded', 'Weekly, monthly and yearly payments recorded automatically', 'Several accounts, with transfers that don’t distort the totals', 'Statistics by category and a balance curve', 'CSV export, and full backup and restore in JSON', 'Six currencies, and light and dark themes'],
+    challenges: ['Recording recurring payments exactly once, even if the phone was off on the due date.', 'Keeping totals exact with a currency that has three decimals, so amounts are whole numbers and never floating point.'],
+    result: 'A working app you can install on Android 7.0 or later. All 19 unit tests pass.',
+    repo: 'https://github.com/benkhlifaaziz148-droid/Masroufi', demo: null,
+    download: '/masroufi/Masroufi.apk', page: '/masroufi/',
   },
   {
     slug: 'rfid-access', title: 'Access & Productivity', subtitle: 'RFID tracking with a live web console',
